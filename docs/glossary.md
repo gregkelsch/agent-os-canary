@@ -11,4 +11,4 @@ behaviour before trusting it with anything that matters.
 evidence, and clearing one gate never implies the next.
 
 **Dry run** — a mode in which a system performs its full decision path but
-refuses to perform its effects. The reciept of a dry run is a log, not a change.
+refuses to perform its effects. The receipt of a dry run is a log, not a change.
